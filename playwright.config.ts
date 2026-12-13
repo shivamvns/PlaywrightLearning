@@ -1,5 +1,5 @@
 import { defineConfig, devices } from '@playwright/test';
-
+import path from 'path';
 /**
  * Read environment variables from file.
  * https://github.com/motdotla/dotenv
@@ -47,7 +47,7 @@ export default defineConfig({
     trace: 'off',
     screenshot: 'only-on-failure',
     video: 'on',
-    storageState:"test_data/authentication.json"
+    storageState: path.resolve(__dirname, 'test_data/authentication.json'),
     
   },
 
